@@ -20,5 +20,5 @@
 - Semester 1 Python (CSE101) and Data Science lab projects, and building daily problem-solving habits
 
 ## Connect With Me
-- **LinkedIn:** [https://www.linkedin.com/in/[your-profile-id]](https://www.linkedin.com/in/[your-profile-id])
-- **Email:** [your-college-email]@krmu.edu.in
+- **LinkedIn:** www.linkedin.com/in/vidhi-dagar-923852453
+- **Email:** 2601840017@krmu.edu.in
